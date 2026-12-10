@@ -1,3 +1,2 @@
 <?php
-// Autor: Izan Atiénzar Morcillo
-echo "Hola, mundo";
+@print "Hola {$argv[1]}\n";
