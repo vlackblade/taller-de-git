@@ -1,4 +1,4 @@
-# Curso de GIT, diciembre, 2026
+# Curso de GIT, diciembre
 
 Repositorio de practicas del Taller de Git y GitHub.
 
