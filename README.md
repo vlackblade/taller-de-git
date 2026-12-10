@@ -1,3 +1,5 @@
 # Curso de GIT
 
 Repositorio de practicas del Taller de Git y GitHub.
+
+Ejemplos del Taller de Git del Aula de Software Libre.
